@@ -11,7 +11,7 @@ Online video games (OVGs) are a hobby many enjoy for social interactions and com
 
 # Methodology
 
-We will conduct tests using the “SilklessCoop” mod for Hollow Knight Silksong \[3\], which has functionality for client-server and P2P architectures. We will compare these architectures quantitatively and qualitatively by collecting metrics and conducting double blind user studies. We will collect the following qualitative metrics: jitter, state desynchronization, and packet loss occurrences; network throughput; and delay. To do so, we must first implement tools within the mod. We will collect subjective comparisons by having players play the mod using both architectures and rate them. We will also investigate improvements to these architectures such as WebRTC P2P \[4\] or latency compensation techniques \[2\].
+We will conduct tests using the “SilklessCoop” mod for Hollow Knight Silksong \[3\], which has functionality for client-server and P2P architectures. We will compare these architectures quantitatively and qualitatively by collecting metrics and conducting double blind user studies. We will collect the following quantitative metrics: jitter, state desynchronization, and packet loss occurrences; network throughput; and delay. To do so, we must first implement tools within the mod. We will collect subjective comparisons by having players play the mod using both architectures and rate them. We will also investigate improvements to these architectures such as WebRTC P2P \[4\] or latency compensation techniques \[2\].
 
 # Expected Deliverables and Time Schedule
 
